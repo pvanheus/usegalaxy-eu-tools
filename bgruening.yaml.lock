@@ -17,16 +17,23 @@ tools:
   revisions:
   - 462b5bc27acd
   tool_panel_section_label: Machine Learning
+- name: simorgh
+  owner: bgruening
+  revisions:
+  - 7cbaa6fd99e8
+  tool_panel_section_label: ChemicalToolBox
 - name: glimmer_glimmer_to_gff
   owner: bgruening
   revisions:
   - 3d71ab1562d7
+  - 7a299251aeb7
   - 891b330ffd94
   tool_panel_section_label: Convert Formats
 - name: graphicsmagick_image_convert
   owner: bgruening
   revisions:
   - 04bfb8ee7e23
+  - 0648279794e5
   - 0ecf92b5a7c5
   - 3ae9331790a6
   - 4e9a3745dce4
@@ -52,12 +59,14 @@ tools:
   - 8dbc700cb940
   - a0f01c777820
   - ab55af10f1ff
+  - db7c0226ebd9
   tool_panel_section_label: Convert Formats
 - name: graphicsmagick_image_compare
   owner: bgruening
   revisions:
   - 19cd03398db8
   - 2a5a0b61a84e
+  - 43ac3b5adbc7
   - 76acb1175c57
   - 8fa7b6892af5
   - bb871fbe177f
@@ -68,11 +77,13 @@ tools:
   owner: bgruening
   revisions:
   - 288f703056b0
+  - 4db4d84e2f9a
   - 62f5a8b130db
   tool_panel_section_label: Convert Formats
 - name: hictk
   owner: bgruening
   revisions:
+  - 0763356a72da
   - 2da980d606cb
   - 6ea4b941a15b
   - af0d9df0641e
@@ -83,8 +94,29 @@ tools:
   owner: bgruening
   revisions:
   - 4926706c13db
+  - 4b5f897760d4
   - 5ad32046903b
   - f6fa7e70120f
+  tool_panel_section_label: Convert Formats
+- name: tei_converter
+  owner: bgruening
+  revisions:
+  - 438878a60b0e
+  tool_panel_section_label: Convert Formats
+- name: spm_raw_header
+  owner: bgruening
+  revisions:
+  - c73ffbe88dc8
+  tool_panel_section_label: Convert Formats
+- name: pynxtools_spm_eln_files
+  owner: bgruening
+  revisions:
+  - bd844c38106c
+  tool_panel_section_label: Convert Formats
+- name: pynxtools_spm_converter
+  owner: bgruening
+  revisions:
+  - 8524d2da6197
   tool_panel_section_label: Convert Formats
 - name: uniprot_rest_interface
   owner: bgruening
@@ -93,6 +125,55 @@ tools:
   - 95fb5712344f
   - bf5121c5c2be
   tool_panel_section_label: Convert Formats
+- name: mirge3_build_database
+  owner: bgruening
+  revisions:
+  - '322699174723'
+- name: grapetree
+  owner: bgruening
+  revisions:
+  - 681e50850546
+  tool_panel_section_label: Phylogenetics
+- name: ciriquant_ciri_de
+  owner: bgruening
+  revisions:
+  - 77334bddab67
+  tool_panel_section_label: RNA Analysis
+- name: ciriquant_ciriquant
+  owner: bgruening
+  revisions:
+  - d0ed6523a53a
+  tool_panel_section_label: RNA Analysis
+- name: ciriquant_prep_ciriquant
+  owner: bgruening
+  revisions:
+  - 935be9a7d20a
+  tool_panel_section_label: RNA Analysis
+- name: cleaverna
+  owner: bgruening
+  revisions:
+  - 93fd85d2d76b
+  tool_panel_section_label: RNA Analysis
+- name: drs_transcript_prediction
+  owner: bgruening
+  revisions:
+  - 8277ab2a0123
+  tool_panel_section_label: RNA Analysis
+- name: fadu
+  owner: bgruening
+  revisions:
+  - ad3216338b9e
+  tool_panel_section_label: RNA Analysis
+- name: mirge3
+  owner: bgruening
+  revisions:
+  - 62e2e2bf4c43
+  tool_panel_section_label: RNA Analysis
+- name: tdrmapper
+  owner: bgruening
+  revisions:
+  - 8dd4a71b532b
+  tool_panel_section_label: RNA Analysis
 - name: sambamba_flagstat
   owner: bgruening
   revisions:
@@ -128,16 +209,23 @@ tools:
   revisions:
   - 6d8444408ff1
   - 6d8be3337e2a
+  - a069e75a344f
   - a6318f87f2cd
   - abba05ead5d7
   - d6ede73082da
   - e009d8260be2
   - e7449b2c14bf
   tool_panel_section_label: Annotation
+- name: confindr
+  owner: bgruening
+  revisions:
+  - 197e465c8164
+  tool_panel_section_label: Annotation
 - name: cpat
   owner: bgruening
   revisions:
   - 1ac12c0cc7a0
+  - 4594ca417b13
   - 7ccc6234b54e
   - 8e9e228c54c4
   tool_panel_section_label: Annotation
@@ -181,16 +269,23 @@ tools:
   revisions:
   - 2ad6adc8d45f
   tool_panel_section_label: Annotation
+- name: lissero
+  owner: bgruening
+  revisions:
+  - 551f099de534
+  tool_panel_section_label: Annotation
 - name: logan_protein_embed_query
   owner: bgruening
   revisions:
   - 1b7b718cc379
   - 6a1fc5577695
+  - fe89f988cb3b
   tool_panel_section_label: Annotation
 - name: logan_protein_search_database
   owner: bgruening
   revisions:
   - 478817e06e95
+  - 62c7a15750a0
   - e69fb0e5dc0e
   tool_panel_section_label: Annotation
 - name: netboxr
@@ -202,6 +297,11 @@ tools:
   owner: bgruening
   revisions:
   - 15cff34c2005
+  tool_panel_section_label: Annotation
+- name: proteinortho
+  owner: bgruening
+  revisions:
+  - 3aff453884a2
   tool_panel_section_label: Annotation
 - name: psortb
   owner: bgruening
@@ -218,6 +318,7 @@ tools:
   owner: rnateam
   revisions:
   - 10b84b577117
+  - aadbe1067c20
   tool_panel_section_label: Annotation
 - name: blobtoolkit
   owner: bgruening
@@ -227,6 +328,7 @@ tools:
   - 53dd00a4ab68
   - 54a68f38cf3f
   - 7d9ee8cd14b8
+  - 81bc4c8bcf10
   - 840822c1e84a
   tool_panel_section_label: Assembly
 - name: canu
@@ -250,6 +352,7 @@ tools:
   - cb8dfd28c16f
   - cd256484eb1a
   - e27815e82dd4
+  - e8d170cf2a46
   tool_panel_section_label: Assembly
 - name: instagraal
   owner: bgruening
@@ -313,6 +416,7 @@ tools:
   owner: bgruening
   revisions:
   - 3dd6be0cd8dd
+  - 743f687633f3
   - 8c99976de71e
   - a34826ae0a73
   - b61022e1b807
@@ -330,17 +434,90 @@ tools:
 - name: kraken_segment
   owner: bgruening
   revisions:
+  - 364af058ce2f
   - fcdc6309be5b
   tool_panel_section_label: Digital Humanities
 - name: kraken_ocr
   owner: bgruening
   revisions:
   - 3acf99e9d32d
+  - 95abbf80c7e6
   tool_panel_section_label: Digital Humanities
 - name: kraken_binarize
   owner: bgruening
   revisions:
   - 0c7d25f70464
+  - b68a6a9e41c6
+  tool_panel_section_label: Digital Humanities
+- name: mfa_validate_dictionary
+  owner: bgruening
+  revisions:
+  - ac5116207ea9
+  tool_panel_section_label: Digital Humanities
+- name: mfa_validate
+  owner: bgruening
+  revisions:
+  - 1e4b45f573d4
+  tool_panel_section_label: Digital Humanities
+- name: mfa_train_tokenizer
+  owner: bgruening
+  revisions:
+  - 940ff03b8551
+  tool_panel_section_label: Digital Humanities
+- name: mfa_train_lm
+  owner: bgruening
+  revisions:
+  - 162c41cb2d58
+  tool_panel_section_label: Digital Humanities
+- name: mfa_train_g2p
+  owner: bgruening
+  revisions:
+  - 373c0495169d
+  tool_panel_section_label: Digital Humanities
+- name: mfa_train_dictionary
+  owner: bgruening
+  revisions:
+  - db1ed6b5c282
+  tool_panel_section_label: Digital Humanities
+- name: mfa_train
+  owner: bgruening
+  revisions:
+  - 36ffa5cba8fc
+  tool_panel_section_label: Digital Humanities
+- name: mfa_tokenize
+  owner: bgruening
+  revisions:
+  - bd740d504c21
+  tool_panel_section_label: Digital Humanities
+- name: mfa_remap_alignments
+  owner: bgruening
+  revisions:
+  - 0dbe57d8085e
+  tool_panel_section_label: Digital Humanities
+- name: mfa_merge
+  owner: bgruening
+  revisions:
+  - b97a56550cee
+  tool_panel_section_label: Digital Humanities
+- name: mfa_g2p
+  owner: bgruening
+  revisions:
+  - bccba139d231
+  tool_panel_section_label: Digital Humanities
+- name: mfa_find_oovs
+  owner: bgruening
+  revisions:
+  - 44b2fc771071
+  tool_panel_section_label: Digital Humanities
+- name: mfa_align
+  owner: bgruening
+  revisions:
+  - 2a8df11b6d59
+  tool_panel_section_label: Digital Humanities
+- name: mfa_adapt
+  owner: bgruening
+  revisions:
+  - 53ed0216af61
   tool_panel_section_label: Digital Humanities
 - name: gfastats
   owner: bgruening
@@ -366,6 +543,7 @@ tools:
 - name: trim_galore
   owner: bgruening
   revisions:
+  - 7462caed7065
   - b94789823aad
   - cd7e644cae1d
   - eefb644655a5
@@ -400,6 +578,7 @@ tools:
   owner: bgruening
   revisions:
   - 9d787305af35
+  - a3f2cd19d45e
   - e36affb1b853
   - e36c4b5d5cd9
   - e83d551e7b8c
@@ -432,6 +611,7 @@ tools:
   - 9fae02363d19
   - b05456e47259
   - b5220726f15a
+  - d4b15d7e638c
   tool_panel_section_label: GIS Data Handling
 - name: 3dtrees_py3dtiles
   owner: bgruening
@@ -444,6 +624,7 @@ tools:
   - 0c99fafe841d
   - 32e076a33f8f
   - 4b51d3803987
+  - 9e203dd2311c
   - a5b16cf86c02
   - a9559f8990b9
   - bd474d8124e3
@@ -455,21 +636,29 @@ tools:
   - 237b54837e85
   - 6d1330bc4774
   - a5cc4a0173bf
+  - c0e925d8696c
   tool_panel_section_label: GIS Data Handling
 - name: 3dtrees_forestmamba
   owner: bgruening
   revisions:
   - ab9b0561b285
+  - d3d6fac76d11
   tool_panel_section_label: GIS Data Handling
 - name: 3dtrees_metadata
   owner: bgruening
   revisions:
   - d3cff3f1ff4e
   tool_panel_section_label: GIS Data Handling
+- name: datavzrd
+  owner: bgruening
+  revisions:
+  - eb55df85ab43
+  tool_panel_section_label: Graph/Display Data
 - name: jbrowse2
   owner: fubar
   revisions:
   - 21bb464c1d53
+  - 329cd8314959
   - 49f3d3878413
   - 4aec47f872b3
   - 56f9a6e0fe80
@@ -530,12 +719,14 @@ tools:
   owner: bgruening
   revisions:
   - 3a9709a4df77
+  - d1994cdece4e
   tool_panel_section_label: Imaging
 - name: bioimage_inference
   owner: bgruening
   revisions:
   - 000f171afabb
   - 4fd6e8b051e9
+  - 51400b964f6a
   - 9b8fc55cb9eb
   - b0f2d3b4a278
   - caea9ee1ffac
@@ -545,6 +736,12 @@ tools:
   owner: bgruening
   revisions:
   - 7b390f574967
+  - b95a36b762f9
+  tool_panel_section_label: Imaging
+- name: sem_analysis
+  owner: bgruening
+  revisions:
+  - be9e15ecdbae
   tool_panel_section_label: Imaging
 - name: woundhealing_scratch_assay
   owner: bgruening
@@ -561,12 +758,14 @@ tools:
 - name: edit_coco_annotation
   owner: bgruening
   revisions:
+  - 0792ed596a12
   - b702f65d511e
   tool_panel_section_label: Imaging
 - name: json2yolosegment
   owner: bgruening
   revisions:
   - 2e6ca212a1af
+  - 3c9290e97a70
   - 7db48c618bbe
   - 8cc1936ab69b
   - fe95917c3e20
@@ -574,6 +773,7 @@ tools:
 - name: yolo_predict
   owner: bgruening
   revisions:
+  - 30583717e2e5
   - 3e9d14e5942f
   - 983ce2a25b48
   - af3eed1f1abe
@@ -586,6 +786,7 @@ tools:
   - 5cc588ef3793
   - 92d5c5e5c734
   - ad05e90d024b
+  - cebdcfa1fc97
   - ece3536c5e0e
   - ffee3c7c90eb
   tool_panel_section_label: Imaging
@@ -594,6 +795,21 @@ tools:
   revisions:
   - fc43cdc81408
   tool_panel_section_label: Imaging
+- name: embed_faiss_search
+  owner: bgruening
+  revisions:
+  - 5aa10a5ec0c4
+  tool_panel_section_label: Machine Learning
+- name: dna_foundation_models
+  owner: bgruening
+  revisions:
+  - 4eea591c45e0
+  tool_panel_section_label: Machine Learning
+- name: cross_encoder_rerank
+  owner: bgruening
+  revisions:
+  - 43a1aeb8dcd4
+  tool_panel_section_label: Machine Learning
 - name: keras_batch_models
   owner: bgruening
   revisions:
@@ -603,11 +819,13 @@ tools:
   - 305c1229ac99
   - 3b8fa4ea9727
   - 679e4ede1191
+  - 7260394d42da
   - 9afec58b2bf9
   tool_panel_section_label: Machine Learning
 - name: keras_model_builder
   owner: bgruening
   revisions:
+  - 0581dcfc466b
   - 65571555c486
   - 66d7efc06000
   - 772e0e89fc68
@@ -624,6 +842,7 @@ tools:
   - 01131463df86
   - 1046cf73236b
   - 1f1fc37cfb42
+  - 4d6281c141d5
   - 8a794e6d3388
   - f22a9297440f
   tool_panel_section_label: Machine Learning
@@ -638,6 +857,7 @@ tools:
   - b6ef6d0cb6b7
   - e1317b5502fa
   - f1b9a42d6809
+  - f7e7b133945f
   tool_panel_section_label: Machine Learning
 - name: ml_visualization_ex
   owner: bgruening
@@ -647,6 +867,7 @@ tools:
   - 1d2a478bb514
   - 21730620a849
   - 5f9c0e99016f
+  - 72b317268335
   - 72c0d2747dc9
   - 947c2eacccb8
   - c7655b5a94af
@@ -663,6 +884,7 @@ tools:
   - 9991c4ddde14
   - b237f27a8afc
   - b6c2289292fa
+  - cbf36b5ec2c1
   - db511406350a
   - eae46976fbb8
   tool_panel_section_label: Machine Learning
@@ -682,6 +904,7 @@ tools:
   - b1eda492f063
   - bc0117538945
   - c33145a815ee
+  - cce2623e64ee
   tool_panel_section_label: Machine Learning
 - name: sklearn_clf_metrics
   owner: bgruening
@@ -690,6 +913,7 @@ tools:
   - 0ee984c1cbd6
   - 3cd0dbc038ec
   - 44f0ce9488fb
+  - 4e57fc04604d
   - 5f9ef68756bc
   - 68afcd163b3d
   - 80ca74b1cb36
@@ -708,6 +932,7 @@ tools:
   - 484a98c44f00
   - 685046e0381a
   - 6c030fe29722
+  - 75ed937689aa
   - 80074b842ebd
   - 9ac0b78c6b6d
   - b0c31e126fa1
@@ -725,6 +950,7 @@ tools:
   - 2d032cff49eb
   - 3e2921875c58
   - 4335cec181ba
+  - 49ad99846957
   - 4ee087eeda62
   - 686d0c3e3b62
   - 75bcb7c19fcf
@@ -744,6 +970,7 @@ tools:
   - 360330a867f0
   - 39ae276e75d9
   - 53616c8b0865
+  - 6ece71719df2
   - 841a6cc5fc58
   - a07ab242b0b5
   - ab4249158912
@@ -762,6 +989,7 @@ tools:
   - 89deaf399ff7
   - 9fda0b82f419
   - ad297a5397a0
+  - ad90ba983391
   - c411ff569a26
   - d0352e8b4c10
   - e19359b23e54
@@ -780,6 +1008,7 @@ tools:
   - 6d21b03e00a1
   - 74adae8d7b0f
   - 9e0e31bd8392
+  - a88c21ab1cf1
   - e918f33f7d4f
   - fcadeadd51ae
   tool_panel_section_label: Machine Learning
@@ -787,6 +1016,7 @@ tools:
   owner: bgruening
   revisions:
   - 2e69c6de354e
+  - 4518afec4129
   - 4a1cd790e323
   - 9a3cb21a3661
   - bfc44324a773
@@ -801,6 +1031,7 @@ tools:
   revisions:
   - 2fc89dcd41c8
   - 40f4447733b2
+  - 4c5081dab096
   - 57938c2f6ef5
   - 67881a837f46
   - 91c4e3331208
@@ -817,6 +1048,7 @@ tools:
   owner: bgruening
   revisions:
   - 1e006ebbcaf5
+  - 64cb53131333
   - 9b067af194b7
   - ac52a5916963
   - e8d6b4acb7c6
@@ -828,6 +1060,7 @@ tools:
   - 1b7ab45c7858
   - 27f8bd20a936
   - a459c68692ca
+  - ab0c4cb885a7
   - c12485d058aa
   - d562708bb095
   - f04f39a6825d
@@ -836,6 +1069,7 @@ tools:
   owner: bgruening
   revisions:
   - 1c25f305db70
+  - 2118651e3949
   - 49525d37843a
   - 4cea939d7b31
   - 5dd3f77a2257
@@ -848,6 +1082,7 @@ tools:
 - name: sklearn_model_validation
   owner: bgruening
   revisions:
+  - 083cd481b54c
   - 33d2606fdb3f
   - 492d34a75de6
   - 56f6ebf69ddc
@@ -873,6 +1108,7 @@ tools:
   - 7ae443e6217d
   - 900c42c3eef4
   - aa83e7e3c398
+  - b08be9b423a9
   - c030e4bb1b39
   - cd02bf168d23
   - d0efc68a3ddb
@@ -887,6 +1123,7 @@ tools:
   - 27903ce9b4be
   - 37e193b3fdd7
   - 4bbaf77573ef
+  - 6005522c68a0
   - 772db6f8bc24
   - 7dd3fb35904f
   - 86d4c2b66e16
@@ -908,6 +1145,7 @@ tools:
   - b07416ec8d16
   - bb6290994f98
   - c84ab9ca4e5c
+  - cfe921188b81
   - d2da602b05cb
   - df87a7702f97
   - e84c0db80565
@@ -919,6 +1157,7 @@ tools:
   - 2d7016b3ae92
   - 3af626081467
   - 435592ba3087
+  - a769c525958e
   - c716b8c86c5d
   - f06ad033c114
   - fbf485fc2d30
@@ -928,6 +1167,7 @@ tools:
   revisions:
   - 268ecaf96b68
   - 28d51b976c29
+  - 32c09deb3897
   - 3badea963c3b
   - 4e6ada84d334
   - 5c9fb40ae174
@@ -946,6 +1186,7 @@ tools:
   - 04b160a26690
   - 3bdb5b6c8ee8
   - 4ba68dd788b3
+  - 64f5a8bc84ec
   - 6cf2a66c46f1
   - 7068b5fcd623
   - 86a086d2bbed
@@ -960,6 +1201,7 @@ tools:
 - name: sklearn_searchcv
   owner: bgruening
   revisions:
+  - 1e2f30c440a4
   - 21d3e08b1a48
   - 25ab6b4e376e
   - 301e07345c93
@@ -981,6 +1223,7 @@ tools:
   - 59f53bbe6ba9
   - 6717e5cc4d05
   - ae4b593c99f8
+  - b3ee1739bd10
   - b78007bf1cb8
   - b94babda32e4
   - fb424213e9dd
@@ -997,6 +1240,7 @@ tools:
   - 61461e52c923
   - 90f2d6532262
   - b7c3e9a3b954
+  - c02003b36bf8
   - da0a22cdcce7
   - de94341feadb
   - e1b37bdc5fbd
@@ -1009,6 +1253,7 @@ tools:
   - 61634a87efc7
   - 6b59e9b96071
   - 89f11e2b0673
+  - dd0598cb9c94
   - ec69cbe34b73
   - f86c0419af43
   tool_panel_section_label: Machine Learning
@@ -1023,6 +1268,7 @@ tools:
   - b3a4682eabb6
   - bde62c243b7e
   - bf2bcf7bd617
+  - d5950f9cdecb
   - ddc4fe317a92
   - e03a58b31c12
   tool_panel_section_label: Machine Learning
@@ -1030,6 +1276,7 @@ tools:
   owner: bgruening
   revisions:
   - 376dd641af44
+  - 444a0c5da66b
   - 6e25381dad5c
   - 910ebff96ddc
   - adc5e53d4297
@@ -1038,6 +1285,11 @@ tools:
   - e8639f65c883
   - e8e5736b632d
   - fc0f9ba14aaa
+  tool_panel_section_label: Machine Learning
+- name: tabicl
+  owner: bgruening
+  revisions:
+  - bdc50ee513ac
   tool_panel_section_label: Machine Learning
 - name: tabpfn
   owner: bgruening
@@ -1059,10 +1311,12 @@ tools:
   owner: bgruening
   revisions:
   - 01b0fcc50e74
+  - 43e7a80b327e
   tool_panel_section_label: Machine Learning
 - name: flexynesis
   owner: bgruening
   revisions:
+  - 09749ea1dabd
   - 0bef7ea84b7f
   - 2134c3079055
   - 6eb6d8e78d06
@@ -1081,6 +1335,7 @@ tools:
   - 693011647a67
   - 9c320e113a6d
   - 9c949eca5d72
+  - e2e821fefc69
   - e6c626b3013b
   - e9a7cb5a3c63
   tool_panel_section_label: Machine Learning
@@ -1088,6 +1343,7 @@ tools:
   owner: bgruening
   revisions:
   - 7a1bae3c974a
+  - ef5e601d32bc
   - f4fa010a53dd
   tool_panel_section_label: Machine Learning
 - name: flexynesis_plot
@@ -1099,6 +1355,7 @@ tools:
   - 5f69690716cb
   - 91d550761220
   - a9d1fe48e1e6
+  - bd20c938f6c4
   tool_panel_section_label: Machine Learning
 - name: flexynesis_utils
   owner: bgruening
@@ -1108,6 +1365,7 @@ tools:
   - 88244f1bdfcf
   - 963b22bdf237
   - c348c91a487d
+  - efb526b25ff4
   - f73ce81f7795
   tool_panel_section_label: Machine Learning
 - name: chatgpt_openai_api
@@ -1133,6 +1391,7 @@ tools:
   - 914a7b992c2c
   - 914dcb4df04c
   - 99898a312165
+  - b0773c28f1db
   - d7551996b4a3
   - f5c7e6442a10
   tool_panel_section_label: Machine Learning
@@ -1141,12 +1400,14 @@ tools:
   revisions:
   - 17a8d7cc176b
   - 1da5c7994686
+  - 413d6d5a5de2
   tool_panel_section_label: Machine Learning
 - name: black_forest_labs_flux
   owner: bgruening
   revisions:
   - 21ee409e6cde
   - 3e22bda128be
+  - 4c6c819d5acb
   - 7939ae8c5fd5
   tool_panel_section_label: Machine Learning
 - name: graphmap_align
@@ -1165,6 +1426,11 @@ tools:
   - 88f29982dad3
   - 9e83243823d9
   - cd355aa0bbcf
+  tool_panel_section_label: Mapping
+- name: samblaster
+  owner: bgruening
+  revisions:
+  - ef9f2a6badbc
   tool_panel_section_label: Mapping
 - name: search_protein_embed_query
   owner: bgruening
@@ -1216,26 +1482,31 @@ tools:
 - name: data_manager_motus
   owner: bgruening
   revisions:
+  - 27bce4678358
   - 603939ba21ec
   - c153e8dd94ad
 - name: sylph_query
   owner: bgruening
   revisions:
+  - 826ba8a06889
   - d2a4c2cb8779
   tool_panel_section_label: Metagenomic Analysis
 - name: sylph_profile
   owner: bgruening
   revisions:
   - 6c1ac7640090
+  - 6d7b96dcbdab
   tool_panel_section_label: Metagenomic Analysis
 - name: data_manager_sylph_database
   owner: bgruening
   revisions:
   - 130224fe2d18
+  - c7a3a5776e68
 - name: data_manager_sylph_tax_database
   owner: bgruening
   revisions:
   - 7862ca465c6b
+  - b6aaab9a1e3d
 - name: tiara
   owner: bgruening
   revisions:
@@ -1263,6 +1534,7 @@ tools:
   owner: bgruening
   revisions:
   - 22847889f95e
+  - 605d9ecf0e26
   tool_panel_section_label: Metagenomic Analysis
 - name: mafft
   owner: rnateam
@@ -1271,6 +1543,7 @@ tools:
   - 1233363389c1
   - 6f28e90db932
   - 8e649f27aa0d
+  - 915a96a29550
   - a65296ffb4a0
   - bcfce5aac49c
   - bf28a8cff401
@@ -1309,6 +1582,71 @@ tools:
   - bec636361cfd
   - de5b3d8f5b90
   tool_panel_section_label: Nanopore
+- name: zenodo_nomad_download
+  owner: bgruening
+  revisions:
+  - ab0abc0bad3e
+  tool_panel_section_label: Other Tools
+- name: pynxtools_peak_finding
+  owner: bgruening
+  revisions:
+  - 0a6a35172776
+  tool_panel_section_label: Other Tools
+- name: nexus_report_builder
+  owner: bgruening
+  revisions:
+  - 17022c4bf2d4
+  tool_panel_section_label: Other Tools
+- name: nexus_llm_input
+  owner: bgruening
+  revisions:
+  - 3b65d032ffaa
+  tool_panel_section_label: Other Tools
+- name: nexus_eln_llm_merge
+  owner: bgruening
+  revisions:
+  - c0a996b3316d
+  tool_panel_section_label: Other Tools
+- name: nexus_eln_builder
+  owner: bgruening
+  revisions:
+  - a81329003973
+  tool_panel_section_label: Other Tools
+- name: new_fave_extract
+  owner: bgruening
+  revisions:
+  - c66b96e557ea
+  tool_panel_section_label: Other Tools
+- name: langchain_text_splitters
+  owner: bgruening
+  revisions:
+  - f8cdbaef8b95
+  tool_panel_section_label: Other Tools
+- name: ketos_train
+  owner: bgruening
+  revisions:
+  - c01192ccb067
+  tool_panel_section_label: Other Tools
+- name: ketos_compile
+  owner: bgruening
+  revisions:
+  - b3ffbfdac05d
+  tool_panel_section_label: Other Tools
+- name: 3dtrees_trajectory
+  owner: bgruening
+  revisions:
+  - 9ac1b43bfef3
+  tool_panel_section_label: Other Tools
+- name: 3dtrees_sidecar
+  owner: bgruening
+  revisions:
+  - d5a67f827fb8
+  tool_panel_section_label: Other Tools
+- name: 3dtrees_raster
+  owner: bgruening
+  revisions:
+  - a4ac600a17e9
+  tool_panel_section_label: Other Tools
 - name: dewseq
   owner: rnateam
   revisions:
@@ -1322,12 +1660,18 @@ tools:
 - name: fastq_info
   owner: bgruening
   revisions:
+  - 2bca15e630a4
   - 7a821cd57b43
   tool_panel_section_label: Quality Control
 - name: 10x_bamtofastq
   owner: bgruening
   revisions:
   - f71fd828c126
+  tool_panel_section_label: Single-cell
+- name: doubletfinder
+  owner: bgruening
+  revisions:
+  - 8e8ed8d84e02
   tool_panel_section_label: Single-cell
 - name: music_compare
   owner: bgruening
@@ -1417,6 +1761,11 @@ tools:
   revisions:
   - 178b22349b79
   tool_panel_section_label: Statistics
+- name: coxph
+  owner: bgruening
+  revisions:
+  - f91f1e05c295
+  tool_panel_section_label: Statistics
 - name: create_tool_recommendation_model
   owner: bgruening
   revisions:
@@ -1441,12 +1790,18 @@ tools:
   - 42b513bed40b
   - 4807e865a946
   - 4efac966af2a
+  - 5118ae177119
   - 602b5fb7ef09
   - 648b81bca7c5
   - a84e6ffd3735
   - d0ed8e976b79
   - ecd247e1ea9c
   - f49aad8f79ea
+  tool_panel_section_label: Statistics
+- name: survminer
+  owner: bgruening
+  revisions:
+  - f5b862f2ad87
   tool_panel_section_label: Statistics
 - name: add_line_to_file
   owner: bgruening
@@ -1459,13 +1814,29 @@ tools:
   - 02dfbbf869d8
   - 10ef1bf99074
   - 156d0908e232
+  - 2dfd91f7b71d
   - 95a9dc82fc9a
   - be2d899bf34a
+  tool_panel_section_label: Text Manipulation
+- name: grobid_grobid
+  owner: iuc
+  revisions:
+  - 8732056dcd3d
+  tool_panel_section_label: Text Manipulation
+- name: grobid_dataset_annotate
+  owner: iuc
+  revisions:
+  - 5de6f2befa42
   tool_panel_section_label: Text Manipulation
 - name: replace_column_by_key_value_file
   owner: bgruening
   revisions:
   - d533e4b75800
+  tool_panel_section_label: Text Manipulation
+- name: yq
+  owner: bgruening
+  revisions:
+  - cfe9a15f5705
   tool_panel_section_label: Text Manipulation
 - name: pharmcat
   owner: bgruening
